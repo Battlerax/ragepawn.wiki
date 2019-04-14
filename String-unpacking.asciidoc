@@ -1,7 +1,8 @@
 Now that format and most of the other functions now return packed strings for efficiency reasons, unpacking them is also very to do so.
 
 Let's say your code looks like this:
-```#define function%0(%1) forward%0(%1); public%0(%1)
+```
+#define function%0(%1) forward%0(%1); public%0(%1)
 
 #include <string>
 native format(output[], const format[], ...);
@@ -18,4 +19,5 @@ function OnFilterScriptInit() {
     // output: Austinz, length: 8
 
     return 1;
-}```
+}
+```
