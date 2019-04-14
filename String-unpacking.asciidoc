@@ -1,4 +1,4 @@
-Now that format and most of the other functions now return packed strings for efficiency reasons, unpacking them is also very to do so.
+Now that format and most of the other functions now return packed strings for efficiency reasons, unpacking them is also very easy to do so.
 
 Let's say your code looks like this:
 ```
